@@ -36,7 +36,7 @@ de 1 em cada 5 pede diretamente a compra. Responder a todos os comentários e co
 - **2 publicações por dia no feed** (manhã e fim de tarde), ~14 por semana.
 - Das 2 publicações diárias, pelo menos 3 por semana são **reels** (vídeo vertical com as capas
   e desenhos dos livros). Os reels são o formato que mais traz seguidores novos.
-- **Stories: 2 a 3 por dia**, publicadas automaticamente ("este ou aquele?", desenhos para pintar,
+- **Stories: até 5 por dia**, publicadas automaticamente ("este ou aquele?", desenhos para pintar,
   bastidores, aviso do post novo).
 
 ## Mix de conteúdos (por semana, 14 posts)

@@ -5,7 +5,7 @@
   "media_base_url": "https://raw.githubusercontent.com/ludicorapress/ludicora-instagram-agent/main",
   "fuso_horario": "Europe/Lisbon",
   "max_posts_por_dia": 2,
-  "max_stories_por_dia": 3,
+  "max_stories_por_dia": 5,
   "max_respostas_por_execucao": 30,
   "visual": {
     "fundo": "#F4EEE3",

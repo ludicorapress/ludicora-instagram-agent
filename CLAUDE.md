@@ -58,7 +58,7 @@ e faz, por esta ordem:
 6. Marca o post como ✅ publicado no calendário.
 
 ### 2b. Stories (todas as execuções)
-1. Publica 1 a 2 stories por execução, até `max_stories_por_dia` por dia (vê em
+1. Publica 1 a 3 stories por execução, até `max_stories_por_dia` por dia (vê em
    `registo/publicacoes.jsonl` quantas já saíram hoje, hora de Lisboa).
 2. Ideias: o post do dia em formato vertical ("novo post 👆"), um desenho do miolo para
    pintar, "este ou aquele?", bastidores, contagem para a Little Big Steps "em breve".
