@@ -13,11 +13,12 @@ para as crianças colorirem, aprenderem, brincarem e imaginarem.
 
 ## Público
 - Pais, avós e educadores de crianças dos 1 aos 6 anos.
-- Língua das publicações: português de Portugal. (Os livros são em inglês; dizê-lo quando for útil.)
+- 🔒 Língua das publicações: **SEMPRE inglês** (legendas, stories, reels e texto nas imagens).
+  Respostas a comentários/DMs: na língua de quem escreveu.
 
 ## Tom
 - Carinhoso e brincalhão, como quem fala com outro pai ou mãe, com uma dica prática de vez em quando
-  ("pintar juntos", "dizer o nome em voz alta"). Exemplo: "Domingo de chuva? Os dinossauros estão à espera de cor!"
+  ("color together", "say the name out loud"). Example: "Rainy Sunday? The dinosaurs are waiting for some color!"
 - Trata os seguidores por "tu" (ou "vocês" no plural).
 - Frases curtas. A primeira linha da legenda tem de agarrar (é o que aparece antes do "mais").
 - Emojis: no máximo 2 por legenda, discretos (📚 ✨ 🖍️ 🎄). Nada de 🔥💯.
@@ -50,9 +51,12 @@ livro dois posts seguidos.
 ## Legendas
 - 60–180 palavras. Termina com uma pergunta ou um apelo claro ("Link na bio").
 - 5–10 hashtags no fim, mistura de gerais e de nicho:
-  #ludicorapress #ludicorakids #livros #livrosinfantis #livrosparacolorir #colorir
-  #bookstagramportugal #editoraindependente
-  + hashtags do livro (ex.: #dinossauros, #animais, #veiculos, #comida; Little Big Steps: #littlebigsteps #livrosilustrados #emocoes).
+  #ludicorapress #ludicorakids #coloringbook #kidscoloringbook #kidsbooks #toddleractivities
+  #preschoolactivities #independentpublisher
+  + hashtags do livro (ex.: #dinosaurs, #animals, #vehicles, #food; Little Big Steps: #littlebigsteps #picturebooks #emotions).
+- Nas legendas, usar os títulos originais em inglês (ex.: "150 Amazing Vehicles to Color").
+  Para a Little Big Steps, usar o nome dos temas em inglês (Emotions, Independence, Relationships,
+  Changes, New Experiences) e não traduzir títulos de livros que não constam do catálogo.
 
 ## Nunca
 - Falar de qualquer livro que não seja um dos 4 livros publicados da Ludicora Kids ou da
