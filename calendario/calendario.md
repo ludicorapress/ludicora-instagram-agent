@@ -5,7 +5,7 @@
 
 | Data | Tipo | Ideia | Imagem | Estado |
 |------|------|-------|--------|--------|
-|      |      |       |        |        |
+|      | 2026-12-20 | Comunidade | Este ou aquele: dinossauros ou animais | media/2026-12-20-este-ou-aquele.jpg | ✅ publicado |
 
 ## Legendas planeadas
 
