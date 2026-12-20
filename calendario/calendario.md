@@ -6,6 +6,7 @@
 | Data | Tipo | Ideia | Imagem | Estado |
 |------|------|-------|--------|--------|
 |      | 2026-12-20 | Comunidade | Este ou aquele: dinossauros ou animais | media/2026-12-20-este-ou-aquele.jpg | ✅ publicado |
+| 2026-12-20 | Livro (Natal) | Amazing Vehicles como presente de Natal — EN | media/2026-12-20-amazing-vehicles-christmas.jpg | ✅ publicado |
 
 ## Legendas planeadas
 
