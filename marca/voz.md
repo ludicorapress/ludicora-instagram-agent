@@ -13,7 +13,8 @@ para as crianças colorirem, aprenderem, brincarem e imaginarem.
 
 ## Público
 - Pais, avós e educadores de crianças dos 1 aos 6 anos.
-- 🔒 Língua das publicações: **SEMPRE inglês** (legendas, stories, reels e texto nas imagens).
+- 🔒 Língua das publicações: **SEMPRE inglês americano (US English)** (legendas, stories, reels e texto nas imagens):
+  color, favorite, mom, gray, center — nunca colour, favourite, mum, grey, centre.
   Respostas a comentários/DMs: na língua de quem escreveu.
 
 ## Tom
