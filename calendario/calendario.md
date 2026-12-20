@@ -1,3 +1,4 @@
+PAUSA
 # Calendário editorial
 
 > O agente preenche e atualiza este ficheiro. Podes editar à vontade:
