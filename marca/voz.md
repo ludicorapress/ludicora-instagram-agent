@@ -21,12 +21,23 @@ para as crianças colorirem, aprenderem, brincarem e imaginarem.
 - Frases curtas. A primeira linha da legenda tem de agarrar (é o que aparece antes do "mais").
 - Emojis: no máximo 2 por legenda, discretos (📚 ✨ 🖍️ 🎄). Nada de 🔥💯.
 
-## Mix de conteúdos (por semana, ~5 posts)
-Rodar pelos 4 livros publicados (Animals, Vehicles, Dinosaurs, Foods), sem repetir o mesmo livro dois dias seguidos.
-- 2× Um livro para colorir — desenho do miolo, capa, "porque vais gostar".
-- 1× Ideia para pintar em família com um dos 4 livros.
-- 1× Little Big Steps "em breve" — uma capa e o pequeno passo que conta (ex.: o primeiro dia de escola), sempre com "em breve".
-- 1× Comunidade — pergunta aos pais (ex.: "Qual é o animal preferido do teu filho para pintar?").
+## Objetivo (definido pelo editor)
+Ganhar o máximo de seguidores e criar uma **comunidade de pais** à volta da Ludicora Kids.
+Por isso: a maior parte das publicações dá algo útil, bonito ou divertido aos pais; só cerca
+de 1 em cada 5 pede diretamente a compra. Responder a todos os comentários e convidar à conversa.
+
+## Ritmo
+- **2 publicações por dia no feed** (manhã e fim de tarde), ~14 por semana.
+- Stories: ver nota no fim (o agente ainda não as publica sozinho).
+
+## Mix de conteúdos (por semana, 14 posts)
+Rodar pelos 4 livros publicados (Animals, Vehicles, Dinosaurs, Foods), sem repetir o mesmo
+livro dois posts seguidos.
+- 4× Um livro para colorir — desenho do miolo, capa, "porque vais gostar".
+- 3× Ideia para pintar ou brincar em família com um dos 4 livros (carrossel passo a passo).
+- 2× Little Big Steps "em breve" — uma capa e o pequeno passo que conta (ex.: o primeiro dia de escola).
+- 3× Comunidade — perguntas aos pais, "este ou aquele?", "mostra-nos o desenho do teu filho".
+- 2× Dicas para pais (ex.: como pintar ajuda a motricidade fina, ideias para dias de chuva), sempre ligadas aos livros.
 - Em dezembro, dar destaque ao Natal (ex.: os livros como presente).
 
 ## Legendas
@@ -44,3 +55,8 @@ Rodar pelos 4 livros publicados (Animals, Vehicles, Dinosaurs, Foods), sem repet
 - Comparar-nos com outras editoras ou criticar outros livros.
 - Publicar fotografias de crianças reais ou dados de clientes.
 - ⚠️ Outros temas a evitar: PREENCHER (se houver).
+
+## Stories (nota do editor)
+O editor quer stories todos os dias (sondagens, bastidores, perguntas). O script do agente
+ainda não publica stories: até isso estar feito, o agente propõe no relatório 2–3 ideias de
+stories por dia, prontas a publicar à mão.
