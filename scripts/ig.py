@@ -16,6 +16,8 @@ Uso (exemplos):
   python3 scripts/ig.py enviar-dm <igsid> "Olá!"
   python3 scripts/ig.py publicar-imagem media/2026-12-22-citacao.jpg "Legenda..."
   python3 scripts/ig.py publicar-carrossel "Legenda..." media/a.jpg media/b.jpg
+  python3 scripts/ig.py publicar-story media/2026-12-22-story.jpg      (imagem ou .mp4, sem legenda)
+  python3 scripts/ig.py publicar-reel media/2026-12-22-reel.mp4 "Legenda..." [--capa media/x.jpg]
   python3 scripts/ig.py metricas <media_id>
 Acrescente --dry-run antes do subcomando para ver os pedidos sem os enviar.
 """
@@ -68,7 +70,7 @@ def url_publico(caminho_local):
     return f"{CONFIG['media_base_url'].rstrip('/')}/{rel}"
 
 
-def esperar_contentor(cid, tentativas=30):
+def esperar_contentor(cid, tentativas=60):
     for _ in range(tentativas):
         st = pedido("GET", cid, {"fields": "status_code,status"})
         if st.get("status_code") in ("FINISHED", "PUBLISHED"):
@@ -110,6 +112,10 @@ def main():
     a = s.add_parser("enviar-dm"); a.add_argument("igsid"); a.add_argument("texto")
     a = s.add_parser("publicar-imagem"); a.add_argument("ficheiro"); a.add_argument("legenda")
     a = s.add_parser("publicar-carrossel"); a.add_argument("legenda"); a.add_argument("ficheiros", nargs="+")
+    a = s.add_parser("publicar-story"); a.add_argument("ficheiro")
+    a = s.add_parser("publicar-reel"); a.add_argument("ficheiro"); a.add_argument("legenda")
+    a.add_argument("--capa", help="imagem de capa do reel (opcional)")
+    a.add_argument("--so-reels", action="store_true", help="não mostrar também no feed")
     a = s.add_parser("metricas"); a.add_argument("media_id")
     a = p.parse_args()
     DRY = a.dry_run
@@ -159,6 +165,21 @@ def main():
                                            "caption": a.legenda})
         out = publicar(c["id"])
         registar("carrossel", out.get("id"), a.legenda, a.ficheiros)
+    elif a.cmd == "publicar-story":
+        video = a.ficheiro.lower().endswith((".mp4", ".mov"))
+        chave = "video_url" if video else "image_url"
+        c = pedido("POST", f"{ig}/media", {"media_type": "STORIES", chave: url_publico(a.ficheiro)})
+        out = publicar(c["id"])
+        registar("story", out.get("id"), "", [a.ficheiro])
+    elif a.cmd == "publicar-reel":
+        if not a.ficheiro.lower().endswith((".mp4", ".mov")):
+            sys.exit("Um reel tem de ser um vídeo .mp4 (gera-o com scripts/video.py).")
+        c = pedido("POST", f"{ig}/media", {
+            "media_type": "REELS", "video_url": url_publico(a.ficheiro), "caption": a.legenda,
+            "share_to_feed": "false" if a.so_reels else "true",
+            "cover_url": url_publico(a.capa) if a.capa else None})
+        out = publicar(c["id"])
+        registar("reel", out.get("id"), a.legenda, [a.ficheiro] + ([a.capa] if a.capa else []))
     elif a.cmd == "metricas":
         out = pedido("GET", f"{a.media_id}/insights", {"metric": "reach,likes,comments,saved,shares"})
     print(json.dumps(out, ensure_ascii=False, indent=2))
