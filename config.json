@@ -1,0 +1,15 @@
+{
+  "ig_user_id": "PREENCHER_ID_DA_CONTA_INSTAGRAM",
+  "page_id": "PREENCHER_ID_DA_PAGINA_FACEBOOK",
+  "api_version": "v23.0",
+  "media_base_url": "https://raw.githubusercontent.com/PREENCHER_UTILIZADOR/ludicora-instagram-agent/main",
+  "fuso_horario": "Europe/Lisbon",
+  "max_posts_por_dia": 1,
+  "max_respostas_por_execucao": 30,
+  "visual": {
+    "fundo": "#F4EEE3",
+    "texto": "#2B2620",
+    "destaque": "#8C3B2E",
+    "assinatura": "LUDICORA PRESS"
+  }
+}
