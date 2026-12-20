@@ -12,7 +12,9 @@ Antes de fazer qualquer coisa, lê:
 - `calendario/calendario.md` — o plano de publicações
 - `registo/publicacoes.jsonl` — o que já foi publicado (não repitas citações nem temas recentes)
 
-Ferramentas: `scripts/ig.py` (API da Meta) e `scripts/cartao.py` (imagens). Corre
+Ferramentas: `scripts/ig.py` (API da Meta), `scripts/cartao.py` (imagens 4:5) e
+`scripts/video.py` (imagens 9:16 para stories e vídeos para reels). Se faltar o Pillow
+ou o ffmpeg: `pip install pillow imageio-ffmpeg`. Corre
 `python3 scripts/ig.py -h` para ver os comandos. O token é injetado pelo proxy de rede:
 nunca o peças, nunca o imprimas.
 
@@ -41,9 +43,23 @@ e faz, por esta ordem:
    legível e sem erros. Se não, corrige e gera de novo.
 4. Faz commit e `git push origin main` da imagem — a Meta vai buscá-la ao URL público,
    por isso o push tem de acontecer ANTES de publicar. Espera ~20 s depois do push.
-5. `python3 scripts/ig.py limite` (não ultrapasses a quota) e depois `publicar-imagem`
-   ou `publicar-carrossel`. Nunca mais de `max_posts_por_dia` por dia.
+5. `python3 scripts/ig.py limite` (não ultrapasses a quota) e depois `publicar-imagem`,
+   `publicar-carrossel` ou `publicar-reel`. Nunca mais de `max_posts_por_dia` por dia
+   (os reels contam como publicações do feed).
+   - **Reel:** `python3 scripts/video.py reel media/AAAA-MM-DD-reel.mp4 img1.jpg img2.jpg ... --seg 3`
+     (3 a 6 imagens, 9–20 s), vê um frame do vídeo antes do push, e depois
+     `publicar-reel media/...mp4 "legenda" --capa media/...jpg`.
 6. Marca o post como ✅ publicado no calendário.
+
+### 2b. Stories (todas as execuções)
+1. Publica 1 a 2 stories por execução, até `max_stories_por_dia` por dia (vê em
+   `registo/publicacoes.jsonl` quantas já saíram hoje, hora de Lisboa).
+2. Ideias: o post do dia em formato vertical ("novo post 👆"), um desenho do miolo para
+   pintar, "este ou aquele?", bastidores, contagem para a Little Big Steps "em breve".
+   O texto vai na própria imagem (as stories não têm legenda): usa `cartao.py` e depois
+   `video.py vertical` para 1080x1920, ou `video.py reel` para uma story em vídeo (≤ 15 s).
+3. Olha para a imagem, faz push, espera ~20 s e `python3 scripts/ig.py publicar-story media/...`.
+4. As mesmas regras da marca aplicam-se às stories.
 
 ### 3. Planeamento (só à segunda-feira, ou se o calendário tiver menos de 7 dias pela frente)
 1. Vê o desempenho dos últimos posts: `posts --n 12` e `metricas <id>` dos mais recentes.
