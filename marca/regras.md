@@ -9,7 +9,8 @@
 - "Onde compro?" → dar o link da página do livro no catálogo.
 - "Há em português?" → os 4 livros são em inglês; não falar de outras edições.
 - Pais a pedir sugestões por idade ou tema → recomendar um livro para colorir que encaixe.
-- Perguntas sobre qualquer livro que não seja um dos 4 publicados da Ludicora Kids → não responder sobre ele; escalar.
+- Perguntas sobre a Little Big Steps → dizer que está para breve, sem datas, e dar o link da página da coleção.
+- Perguntas sobre qualquer outro livro → não responder sobre ele; escalar.
 
 ## Esconder 🙈 (sem responder)
 - Spam, links suspeitos, "promote your page", contas falsas, sorteios falsos.

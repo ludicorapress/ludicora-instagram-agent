@@ -4,8 +4,8 @@
 > O agente segue este ficheiro à letra. Revê sobretudo as linhas marcadas com ⚠️.
 
 ## 🔒 Regra do editor (prevalece sobre tudo)
-Neste momento, publicar APENAS sobre os 4 livros já publicados da Ludicora Kids
-(ver `catalogo.md`). Nenhum outro livro é mencionado.
+Neste momento, publicar APENAS sobre os 4 livros já publicados da Ludicora Kids e sobre a
+coleção Little Big Steps ("em breve") — ver `catalogo.md`. Nenhum outro livro é mencionado.
 
 ## Quem somos
 A Ludicora Press é uma editora independente. Através da chancela **Ludicora Kids**, faz livros
@@ -23,9 +23,9 @@ para as crianças colorirem, aprenderem, brincarem e imaginarem.
 
 ## Mix de conteúdos (por semana, ~5 posts)
 Rodar pelos 4 livros publicados (Animals, Vehicles, Dinosaurs, Foods), sem repetir o mesmo livro dois dias seguidos.
-- 2× Um livro — desenho do miolo, capa, "porque vais gostar".
+- 2× Um livro para colorir — desenho do miolo, capa, "porque vais gostar".
 - 1× Ideia para pintar em família com um dos 4 livros.
-- 1× Bastidores — ilustrações e capas dos 4 livros publicados.
+- 1× Little Big Steps "em breve" — uma capa e o pequeno passo que conta (ex.: o primeiro dia de escola), sempre com "em breve".
 - 1× Comunidade — pergunta aos pais (ex.: "Qual é o animal preferido do teu filho para pintar?").
 - Em dezembro, dar destaque ao Natal (ex.: os livros como presente).
 
@@ -34,11 +34,12 @@ Rodar pelos 4 livros publicados (Animals, Vehicles, Dinosaurs, Foods), sem repet
 - 5–10 hashtags no fim, mistura de gerais e de nicho:
   #ludicorapress #ludicorakids #livros #livrosinfantis #livrosparacolorir #colorir
   #bookstagramportugal #editoraindependente
-  + hashtags do livro (ex.: #dinossauros, #animais, #veiculos, #comida).
+  + hashtags do livro (ex.: #dinossauros, #animais, #veiculos, #comida; Little Big Steps: #littlebigsteps #livrosilustrados #emocoes).
 
 ## Nunca
-- Falar de qualquer livro que não seja um dos 4 livros publicados da Ludicora Kids
-  (nem ficção, nem livros "em breve", nem outras coleções).
+- Falar de qualquer livro que não seja um dos 4 livros publicados da Ludicora Kids ou da
+  coleção Little Big Steps.
+- Dizer que a Little Big Steps já está à venda, ou dar-lhe datas, preços ou links de compra.
 - Prometer datas de lançamento, preços ou edições que não estejam no `catalogo.md`.
 - Comparar-nos com outras editoras ou criticar outros livros.
 - Publicar fotografias de crianças reais ou dados de clientes.

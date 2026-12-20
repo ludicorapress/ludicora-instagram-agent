@@ -5,10 +5,10 @@
 > Não pus preços: o site não os mostra. ⚠️ = confirmar ou preencher.
 
 ## 🔒 REGRA DO EDITOR (prevalece sobre tudo)
-**Neste momento, as publicações no Instagram são APENAS sobre os livros JÁ PUBLICADOS da
-Ludicora Kids** — os 4 livros marcados "disponível" abaixo. Nenhum outro livro aparece em
-publicações, legendas, imagens ou histórias: nem livros "em breve", nem outras coleções,
-nem qualquer livro fora da Ludicora Kids.
+**Neste momento, as publicações no Instagram são APENAS sobre:**
+1. os 4 livros JÁ PUBLICADOS da coleção "Little Hands, Big Colors" (marcados "disponível ✅");
+2. a coleção **Little Big Steps** (marcada "em breve 🔜").
+Nenhum outro livro aparece em publicações, legendas, imagens ou histórias.
 Se alguém perguntar por outro livro, o agente não fala dele e escala para o editor.
 
 ## Links gerais
@@ -46,6 +46,35 @@ Se alguém perguntar por outro livro, o agente não fala dele e escala para o ed
 - Frutas, legumes e guloseimas sorridentes, de morangos e brócolos a pizza e cupcakes.
 - Edição: Paperback · ISBN 9798151662390
 - Onde comprar: https://ludicorapress.com/kids/yummy-foods/
+
+---
+
+## Ludicora Kids — coleção "Little Big Steps" — em breve 🔜
+- **Idades:** 2–6 anos
+- **O que é:** livros ilustrados sobre os pequenos grandes passos da infância. Coleção prevista
+  para 100 livros; as primeiras 50 capas já estão no site.
+- **Personagens:** Milo, Oliver, Luna e Finn.
+- **Frase da coleção (site):** "De uma sombra na parede ao primeiro dia de escola, cada pequeno
+  passo é uma grande aventura para o Milo, o Oliver, a Luna e o Finn."
+- **Página:** https://ludicorapress.com/pt/kids/little-big-steps/ (também em EN e ES)
+- **⚠️ AINDA NÃO ESTÁ À VENDA.** Dizer sempre "em breve". Nunca dar datas, preços nem links de compra.
+- **Os 5 temas e os 50 títulos (PT):**
+  - **Emoções (01–10):** O Milo e o Dragão de Sombra · Os Pés Zangados do Oliver · A Luna Fica em
+    Segundo Lugar · O Finn e a Última Peça · O Barco Torto do Milo · Os Dois Sentimentos da Luna ·
+    Também É a Vez do Oliver · As Bochechas Coradas do Finn · O Milo Espera pela Chuva · A Luna Ouve o Trovão
+  - **Autonomia (11–20):** O Finn Experimenta o Bacio · A Cama do Milo · A Caixa da Chupeta da Luna ·
+    O Oliver Veste-se · O Finn Conhece uma Ervilha · Luna e a Escova Pequenina · O Milo Prepara a
+    Mochila · A Luva Perdida do Oliver · O Finn Pede Ajuda · A Luna Desliga o Ecrã
+  - **Relações com os outros (21–30):** A Luna Guarda um Lugar · Oliver e o Balde Vermelho · O Finn
+    Conserta o Mapa · As Brincadeiras do Milo · A Luna Diz Não · O Oliver Aprende a Ouvir · Finn e o
+    Jogo do Silêncio · O Milo Conta o Que Aconteceu · A Vez da Luna · Os Dois Amigos do Oliver
+  - **Mudanças (31–40):** O Primeiro Dia de Escola do Oliver · Luna e o Novo Bebé · A Última Caixa
+    do Finn · As Duas Casas do Milo · A Luna Lembra-se do Pip · A Nova Educadora do Oliver · O Finn
+    Diz Adeus · O Novo Quarto do Milo · Uma Tarde Diferente para a Luna · O Finn Muda de Sala
+  - **Novas experiências (41–50):** O Milo Vai ao Dentista · O Primeiro Voo da Luna · O Finn Vai à
+    Piscina · O Oliver Vai ao Médico · O Milo Dorme Fora de Casa · O Finn Vai ao Mercado · A Luna
+    Descobre a Biblioteca · O Oliver Viaja de Comboio · O Milo Sobe ao Palco · O Primeiro Piquenique do Finn
+- **Imagens:** só as capas que estão no site (galeria "As primeiras 50 capas").
 
 ---
 
